@@ -5,4 +5,5 @@ Change in all services by single commit on Monorepo could be effective but risky
 1. Rank the services from tier 0 (the most important) to tier 5 (the least important).
 2. Apply the update to the less important services.
 3. If things look good, more important services follow.
+
 With the goal of finishing the rollout to all services within 24 hours, Uber simulates deployments to test how long the process will take. If it deploys too fast, safety is at risk. If it deploys too slowly, new features are delayed. Uber uses data to optimitze the safety and the speed.
