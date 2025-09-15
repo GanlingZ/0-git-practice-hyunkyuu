@@ -7,3 +7,8 @@ Change in all services by single commit on Monorepo could be effective but risky
 3. If things look good, more important services follow.
 
 With the goal of finishing the rollout to all services within 24 hours, Uber simulates deployments to test how long the process will take. If it deploys too fast, safety is at risk. If it deploys too slowly, new features are delayed. Uber uses data to optimitze the safety and the speed.
+
+
+**Pull request message**
+What I found interesting is that it breaks done how Uber's software works precisely in the software engineering level but not the user level, and it provides sufficient number of graphs to explain themselves. 
+-Ganling Zhou-
